@@ -1,19 +1,13 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7W/giphy.gif" width="30px"> Ahmad Abdulkarim (Akoding)
+# Ahmad Abdulkarim (Akoding)
 ### Flutter Engineer · App Architect · Problem Solver
 
-<p align="center">
-  <a href="https://github.com/Ahmaddoolt"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=2F93FF&center=true&vCenter=true&width=600&lines=Building+production-grade+Flutter+apps;iOS+%2B+Android+%C2%B7+Clean+Architecture+%C2%B7+Riverpod;Arabic+%2F+English+%C2%B7+Calm%2C+confident+UI" alt="Typing SVG"></a>
-</p>
-
-<p align="center">
+<p align="left">
   <a href="https://akoding.dev"><img src="https://img.shields.io/badge/Portfolio-akoding.dev-2F93FF?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://akoding.dev/Ahmad-Abdulkarim-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-FF6B6B?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV"></a>
   <a href="https://www.linkedin.com/in/ahmad-abdulkarim/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ahmaddoolt@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Ahmaddoolt"><img src="https://komarev.com/ghpvc/?username=Ahmaddoolt&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"></a>
 </p>
 
-I'm a **product-minded mobile engineer** who ships complete, polished mobile experiences from initial concept through store releases. I focus on reliable application architecture, custom native integrations, and smooth client experiences supporting both English and Arabic audiences.
+I build production-minded mobile apps from product thinking through release, with a focus on clear flows, reliable architecture, and Arabic/English experiences.
 
 ---
 
@@ -102,15 +96,6 @@ I design, build, and publish my own apps end-to-end, covering the frontend flows
 * 📝 **Lisio** (Notes & Tasks Workspace)  
   *An offline task and note workspace with voice capture, reminders, sketching, and categories.*  
   `Voice Capture` • `Reminders` • `Hive` • `Offline-First`
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmaddoolt&show_icons=true&theme=tokyonight&title_color=2f93ff&icon_color=19d3e0&text_color=b6bdca&bg_color=08090d&hide_border=true" alt="Ahmaddoolt GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmaddoolt&theme=tokyonight&ring=2f93ff&fire=19d3e0&currStreakNum=f3f5f9&sideNums=b6bdca&background=08090d&hide_border=true" alt="Ahmaddoolt Streak Stats" width="48%" />
-</p>
 
 ---
 
