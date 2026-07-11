@@ -1,31 +1,37 @@
 # Ahmad Abdulkarim
 
-**Flutter / Mobile Application Developer** building thoughtful mobile products from product design through release.
+## Flutter Developer
 
-[Portfolio](https://akoding.dev) · [LinkedIn](https://www.linkedin.com/in/ahmad-abdulkarim/) · [Email](mailto:ahmaddoolt@gmail.com)
+I build production-minded mobile apps from product thinking through release, with a focus on clear flows, reliable architecture, and Arabic/English experiences.
 
-## Selected products
+[Portfolio](https://akoding.dev) · [CV](https://akoding.dev/Ahmad-Abdulkarim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ahmad-abdulkarim/) · [Email](mailto:ahmaddoolt@gmail.com)
 
-| Product | Focus | Link |
-| --- | --- | --- |
-| Wareed | Role-based blood donation coordination with maps and alerts | [Open source](https://github.com/Ahmaddoolt/bloody) |
-| UniCurve | Course tracking, academic history, and GPA planning | [Google Play](https://play.google.com/store/apps/details?id=com.clovertech.unicurve) |
-| Otobees | Offline-aware Damascus micro-bus route planning | [Google Play](https://play.google.com/store/apps/details?id=com.clovercore.otobees) |
-| Budgilo | Private personal-finance tracking, budgets, and localization | [Google Play](https://play.google.com/store/apps/details?id=com.budgifydev.budgify) |
-| Lisio | Voice capture, tasks, reminders, and notes | [Google Play](https://play.google.com/store/apps/details?id=com.megoabkm.lisio) |
+## Featured work
+
+### Wareed — Open source
+
+Role-based blood-donation coordination with maps, alerts, and Arabic/English support. [View the source](https://github.com/Ahmaddoolt/bloody)
+
+### UniCurve — Google Play
+
+Course tracking, academic history, GPA planning, and study tools. [View on Google Play](https://play.google.com/store/apps/details?id=com.clovertech.unicurve)
+
+### Otobees — Google Play
+
+Offline-aware Damascus micro-bus route planning and navigation. [View on Google Play](https://play.google.com/store/apps/details?id=com.clovercore.otobees)
 
 ## Production experience
 
-I work as a Mobile Application Developer at [IT-LAND Technologies](https://www.linkedin.com/company/it-land-technologies), contributing to ride-hailing, education, and real-time communication products. My work includes mobile architecture, maps and background location, native platform integration, and polished user flows.
+**Mobile Application Developer · [IT-LAND Technologies](https://www.linkedin.com/company/it-land-technologies)**
 
-## Core toolkit
+Contributing to mobile products across ride-hailing, education, and real-time communication, including maps and background location, native platform integrations, and polished user flows.
 
-Flutter · Dart · Riverpod · Firebase · Supabase · SQLite · Google Maps · REST APIs · Localization & RTL · Git
+## Core technologies
 
-## Repository guide
+Flutter · Dart · Riverpod · Firebase · Supabase · Google Maps
 
-- `bloody` is the open-source Wareed project and the best code sample to start with.
-- `data` contains the transit dataset used by Otobees.
-- Other public repositories marked **legacy** are retained as earlier work, not as current production samples.
+## Education
 
-For current work and verified product screens, visit [akoding.dev](https://akoding.dev).
+**B.Sc. in Information Engineering** · Aljazeera Private University · 2024
+
+For verified product screens and current work, visit [akoding.dev](https://akoding.dev).
