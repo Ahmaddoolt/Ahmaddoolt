@@ -1,110 +1,76 @@
-# Ahmad Abdulkarim (Akoding)
-### Flutter Engineer · App Architect · Problem Solver
+# Ahmad Abdulkarim
 
-<p align="left">
-  <a href="https://akoding.dev"><img src="https://img.shields.io/badge/Portfolio-akoding.dev-2F93FF?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmad-abdulkarim/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ahmaddoolt@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I'm a Flutter developer in Damascus. A lot of my work is on things that have to keep working when the phone is locked, the app is closed or there's no signal: ride requests that ring, video calls that connect, bus trips you can plan offline.
 
-I build production-minded mobile apps from product thinking through release, with a focus on clear flows, reliable architecture, and Arabic/English experiences.
+I've worked at IT Land Technologies since June 2025, and I build my own apps under the name Akoding.
 
----
+[akoding.dev](https://akoding.dev) · [LinkedIn](https://www.linkedin.com/in/ahmad-abdulkarim/) · [ahmaddoolt@gmail.com](mailto:ahmaddoolt@gmail.com)
 
-## 🛠️ Tech Stack & Skills
+## At IT Land Technologies
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>📱 Mobile & Frontend</h4>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-      <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" alt="iOS">
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-      <br><br>
-      <code>Riverpod</code> • <code>BLoC</code> • <code>CallKit</code> • <code>Agora</code> • <code>BigBlueButton</code> • <code>Background Services</code> • <code>Native Java/Kotlin</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4>⚙️ Backend & APIs</h4>
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#">
-      <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
-      <img src="https://img.shields.io/badge/REST_APIs-6a7bff?style=for-the-badge" alt="REST APIs">
-      <br><br>
-      <code>RESTful Endpoints</code> • <code>Pusher</code> • <code>WebSocket Real-time Communication</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>☁️ Data & Cloud</h4>
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres">
-      <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-      <br><br>
-      <code>Hive</code> • <code>NoSQL</code> • <code>Database Optimization</code> • <code>GitHub Actions CI/CD</code>
-    </td>
-    <td valign="top" width="50%">
-      <h4>🎨 Product & Engineering</h4>
-      <img src="https://img.shields.io/badge/Clean_Architecture-19d3e0?style=for-the-badge" alt="Clean Arch">
-      <img src="https://img.shields.io/badge/SOLID_&amp;_OOP-2f93ff?style=for-the-badge" alt="SOLID">
-      <br><br>
-      <code>MVVM Pattern</code> • <code>UX Design Thinking</code> • <code>Design Systems</code> • <code>Accessibility & RTL Support</code>
-    </td>
-  </tr>
-</table>
+### Wi: ride-hailing apps for drivers and passengers
 
----
+A driver who doesn't hear a request loses the ride. On Android I built a full-screen alert in native Java that wakes a locked phone and shows the route, the price, and the Accept and Decline buttons. A request can arrive by push, live socket or background polling, so the app removes duplicates and rings once.
 
-## 💼 Production Experience
+For passengers I built scheduled rides and international trips with a choice of vehicle. I also moved both apps' state management from GetX to BLoC. Together they have about 1,000 automated tests.
 
-### **Mobile Application Developer** | [IT-LAND Technologies](https://www.linkedin.com/company/it-land-technologies) *(Jun 2025 — Present)*
-Collaborating with backend teams and stakeholders to build and refine active client products:
+Wi Driver: [Google Play](https://play.google.com/store/apps/details?id=com.wi.driverAn) · [App Store](https://apps.apple.com/app/id6760003567)<br>
+Wi Ride & More: [Google Play](https://play.google.com/store/apps/details?id=com.wi.passenger) · [App Store](https://apps.apple.com/app/id6759909887)
 
-| Project | Contribution | Links |
-| :--- | :--- | :--- |
-| **Wi Ride & More** | Native-style ride-request presentation, live car tracking, background location, client-side fare work | [Google Play](https://play.google.com/store/apps/details?id=com.wi.passenger) · [App Store](https://apps.apple.com/nl/app/wi-ride-more/id6759909887) |
-| **Wi Driver** | Real-time driver updates with Pusher, background services, customized CallKit integration | [Google Play](https://play.google.com/store/apps/details?id=com.wi.driverAn) · [App Store](https://apps.apple.com/nl/app/wi-drivers/id6760003567) |
-| **Mada Education** | Student/teacher mobile app work, live BigBlueButton classrooms | [Student](https://play.google.com/store/apps/details?id=net.expertree) · [Teacher](https://play.google.com/store/apps/details?id=net.expertree.teacher) |
-| **Signo** | In-call chat experience for a QR-to-call video service supporting sign-language interpretation | [Google Play](https://play.google.com/store/apps/details?id=com.itland.metasign) · [App Store](https://apps.apple.com/nl/app/signo-application/id1642515920) |
+### Signo: video calls with a sign language interpreter
 
----
+If you answer a call while the app is closed, the phone reports your answer before Flutter has started, and the answer can get lost. I made Signo pick that call up on launch, but only when it was really answered, so a phone that is still ringing never joins by itself. I work on Signo with a team, and I also added the in-call chat and redesigned many of the screens.
 
-## 🚀 Independent Products
+[Google Play](https://play.google.com/store/apps/details?id=com.itland.metasign) · [App Store](https://apps.apple.com/app/id1642515920)
 
-I design, build, and publish my own apps end-to-end, covering the frontend flows, local data strategies, and publishing cycles:
+### Mada: student and teacher apps for online tutoring
 
-* 🎓 **UniCurve** (Academic Companion)  
-  *A student companion for tracking courses, academic history, GPA progress, and study planning.*  
-  `Flutter` • `Riverpod` • `Supabase` • `Dart`  
-  *(Link: [Google Play](https://play.google.com/store/apps/details?id=com.clovertech.unicurve))*
+A team project with live classes on BigBlueButton. My part includes the checkout redesign, shared links that open the right class, and the wallet where teachers follow their earnings.
 
-* 🚌 **Otobees** (Transit Routing)  
-  *Offline-aware Damascus micro-bus route planning and transit navigation.*  
-  `Flutter` • `Google Maps` • `SQLite` • `Riverpod` • `Supabase`  
-  *(Link: [Google Play](https://play.google.com/store/apps/details?id=com.clovercore.otobees))*
+[Student app](https://play.google.com/store/apps/details?id=net.expertree) · [Teacher app](https://play.google.com/store/apps/details?id=net.expertree.teacher)
 
-* 🩸 **Wareed** (Blood Donation Network)  
-  *Role-based blood-donation coordination with maps, alerts, and Arabic/English support.*  
-  `Flutter` • `Riverpod` • `Supabase` • `Google Maps` • `Firebase Messaging`  
-  *(Link: [GitHub Source](https://github.com/Ahmaddoolt/bloody))*
+### Wosoul: website accessibility, in development
 
-* 💵 **Budgilo** (Personal Finance)  
-  *A private expense and income tracker with wallets, budgets, analytics, multi-currency support, and 13 languages.*  
-  `Flutter` • `Riverpod` • `Hive` • `fl_chart` • `Local Notifications`
+A widget that lets visitors change how a website looks and have it read aloud, in Arabic and English. I work on the TypeScript SDK, its ASP.NET Core API and the portal for site owners.
 
-* 📝 **Lisio** (Notes & Tasks Workspace)  
-  *An offline task and note workspace with voice capture, reminders, sketching, and categories.*  
-  `Voice Capture` • `Reminders` • `Hive` • `Offline-First`
+## My own apps
 
----
+### Otobees: a route planner for Damascus microbuses
 
-## 🎓 Education
-* **B.Sc. in Information Engineering**  
-  *Aljazeera Private University — Graduated 2024*
+Volunteers ride the lines and record them. The app finds direct rides and trips with up to two transfers, and the search runs on the phone, so it works without a connection.
 
----
+Behind it is Otobees Admin, a private tool I built to record a line by GPS, clean up the path and publish it as a signed update, so a new route doesn't need an app release.
 
-<p align="center">
-  <sub>Let's build something awesome together. Explore the interactive interface, live CV, and verified screens at <a href="https://akoding.dev">akoding.dev</a>.</sub>
-</p>
+[Google Play](https://play.google.com/store/apps/details?id=com.clovercore.otobees)
+
+### Smaller apps
+
+- **UniCurve** tracks courses and GPA for university students, and works out the grades they need to reach a target. [Google Play](https://play.google.com/store/apps/details?id=com.clovertech.unicurve)
+- **Budgilo** tracks income and spending offline, with wallets, 142 currencies and 13 languages. [Google Play](https://play.google.com/store/apps/details?id=com.budgifydev.budgify) · [Code](https://github.com/Ahmaddoolt/budgify-app)
+- **Wareed** connects blood donors in Syria with people who need them, by blood type and distance, and sends alerts. [Code](https://github.com/Ahmaddoolt/bloody)
+
+## Right now
+
+- Adding an offline map and place search to Otobees
+- Learning C# and ASP.NET Core by building a data server for Otobees
+- Building Akoding DevKit, a private toolkit of the parts every app needs: sign-in, notifications, maps, logging
+
+## How I work
+
+I write a short spec before I build a feature. I use AI coding agents for part of the work, and I review and test the result.
+
+Most of my code is in private repositories, so the activity graph on this page shows only a small part of it.
+
+## Tools
+
+**Every day:** Flutter, Dart, BLoC, Riverpod, native Android (Java and Kotlin), Agora, CallKit, Pusher, Firebase, Google Maps, Supabase, SQLite, Hive<br>
+**Also:** TypeScript, PostgreSQL<br>
+**Learning:** C#, ASP.NET Core, EF Core, Docker
+
+## Background
+
+B.Sc. in Information Engineering, Aljazeera Private University, 2024<br>
+Web Accessibility certificate, ITU Academy, November 2026<br>
+Arabic (native) and English
+
+I'm open to mobile roles and collaborations. Write to me at [ahmaddoolt@gmail.com](mailto:ahmaddoolt@gmail.com).
