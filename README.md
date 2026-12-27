@@ -10,7 +10,7 @@
 
 I'm a Flutter developer in Damascus. A lot of my work is on things that have to keep working when the phone is locked, the app is closed or there's no signal: ride requests that ring, video calls that connect, bus trips you can plan offline.
 
-I've worked at IT Land Technologies since June 2025, and I build my own apps under the name Akoding.
+I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies) since June 2025, and I build my own apps under the name Akoding.
 
 ## 🛠️ Tech stack
 
@@ -34,7 +34,7 @@ I've worked at IT Land Technologies since June 2025, and I build my own apps und
 <img src="https://img.shields.io/badge/Pusher-5A2D82?style=for-the-badge&amp;logo=pusher&amp;logoColor=white" alt="Pusher">
 <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&amp;logo=firebase&amp;logoColor=white" alt="Firebase">
 <img src="https://img.shields.io/badge/Google_Maps-1A66D6?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Google Maps"></p>
-<p><code>Video&nbsp;calls</code> <code>Push&nbsp;notifications</code> <code>Live&nbsp;tracking</code></p>
+<p><code>WebSockets</code> <code>Video&nbsp;calls</code> <code>Push&nbsp;notifications</code> <code>Live&nbsp;tracking</code></p>
 </td>
 </tr>
 <tr>
@@ -44,7 +44,16 @@ I've worked at IT Land Technologies since June 2025, and I build my own apps und
 <img src="https://img.shields.io/badge/SQLite-0F6A9B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></p>
-<p><code>Hive</code> <code>Offline-first</code> <code>REST&nbsp;APIs</code></p>
+<p><code>Hive</code> <code>NoSQL</code> <code>Offline‑first</code> <code>REST&nbsp;APIs</code></p>
+</td>
+</tr>
+<tr>
+<td width="130"><b>🎨&nbsp;Product and engineering</b></td>
+<td>
+<p><img src="https://img.shields.io/badge/Clean_Architecture-0E7C86?style=for-the-badge" alt="Clean Architecture">
+<img src="https://img.shields.io/badge/SOLID_%26_OOP-5B5BD6?style=for-the-badge" alt="SOLID &amp; OOP">
+<img src="https://img.shields.io/badge/GitHub_Actions-0969DA?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"></p>
+<p><code>Design&nbsp;systems</code> <code>MVVM</code> <code>UX&nbsp;thinking</code> <code>Accessibility</code> <code>Arabic&nbsp;and&nbsp;RTL</code></p>
 </td>
 </tr>
 <tr>
@@ -129,7 +138,7 @@ I've worked at IT Land Technologies since June 2025, and I build my own apps und
 <td>
 <h3>Budgilo: income and spending tracker</h3>
 <p>Works offline, with wallets, 142 currencies and 13 languages.</p>
-<p><code>Flutter</code> <code>Riverpod</code> <code>Hive</code></p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Hive</code> <code>fl_chart</code> <code>Local&nbsp;notifications</code></p>
 <p><a href="https://play.google.com/store/apps/details?id=com.budgifydev.budgify"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a> <a href="https://github.com/Ahmaddoolt/budgify-app"><img src="https://img.shields.io/badge/Source_code-5B5BD6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code"></a></p>
 </td>
 </tr>
@@ -138,7 +147,7 @@ I've worked at IT Land Technologies since June 2025, and I build my own apps und
 <td>
 <h3>Wareed: blood donation in Syria</h3>
 <p>Connects blood donors with people who need them, by blood type and distance, and sends alerts.</p>
-<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code> <code>Firebase</code> <code>Google&nbsp;Maps</code></p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code> <code>Firebase&nbsp;Messaging</code> <code>Google&nbsp;Maps</code></p>
 <p><a href="https://github.com/Ahmaddoolt/bloody"><img src="https://img.shields.io/badge/Source_code-5B5BD6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code"></a></p>
 </td>
 </tr>
