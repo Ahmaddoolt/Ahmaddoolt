@@ -155,29 +155,41 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 
 <table>
 <tr>
-<td width="84" align="center" valign="top"><br><img src="assets/icons/otobees.png" width="56" alt="Otobees icon"><br><br><img src="assets/icons/otobees-admin.png" width="56" alt="Otobees Admin icon"></td>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/otobees.png" width="56" alt="Otobees icon"></td>
 <td>
 <h3>Otobees: a route planner for Damascus microbuses</h3>
-<p>Volunteers ride the lines and record them. The app finds direct rides and trips with up to two transfers, and the search runs on the phone, so it works without a connection.</p>
-<p>Behind it is Otobees Admin, a private tool I built to record a line by GPS, clean up the path and publish it as a signed update, so a new route doesn't need an app release.</p>
-<p><code>Flutter</code> <code>Riverpod</code> <code>Google&nbsp;Maps</code> <code>SQLite</code> <code>Supabase</code></p>
-<p><a href="https://play.google.com/store/apps/details?id=com.clovercore.otobees"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a> <img src="https://img.shields.io/badge/Otobees_Admin-Private_tool-5B6779?style=flat-square" alt="Otobees Admin: Private tool"></p>
+<p>Choose where you're going, and the app shows which microbus to take, where to board and where to change. It finds direct rides and trips with up to two transfers, and the search runs on the phone, so it works without a connection.</p>
+<p>The route search is a breadth-first search over a graph of the lines, with a spatial grid that quickly finds the ones nearby. The graph is built in a background isolate, so the map keeps responding. New routes arrive as data updates, without an app release.</p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Google&nbsp;Maps</code> <code>SQLite</code> <code>Supabase</code> <code>Dart&nbsp;isolates</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.clovercore.otobees"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a></p>
+</td>
+</tr>
+<tr>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/otobees-admin.png" width="56" alt="Otobees Admin icon"></td>
+<td>
+<h3>Otobees Admin: the tool that maps the network</h3>
+<p>Volunteers ride the lines and record them by GPS. Raw GPS is messy, so the app filters out weak signals and impossible speeds. On the map I can then join paths, clean up points without losing the curves, undo edits and match landmarks to the route.</p>
+<p>Coverage maps, drawn with Voronoi regions, show which areas still need lines. Each city's data is signed with Ed25519 and published for riders, with a second source as a backup. It has more than 1,200 passing tests.</p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Google&nbsp;Maps</code> <code>PostgreSQL</code> <code>Supabase</code> <code>GoRouter</code></p>
+<p><img src="https://img.shields.io/badge/Status-Private_tool-5B6779?style=flat-square" alt="Status: Private tool"></p>
 </td>
 </tr>
 <tr>
 <td width="84" align="center" valign="top"><br><img src="assets/icons/unicurve.png" width="56" alt="UniCurve icon"></td>
 <td>
-<h3>UniCurve: for university students</h3>
-<p>Tracks courses and GPA, and works out the grades you need to reach a target.</p>
-<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code></p>
+<h3>UniCurve: plan a semester and reach a target GPA</h3>
+<p>Students set their priorities, and the app builds a weekly timetable with no clashes. A backtracking search checks prerequisites, credit hours and lecture and practical groups, offers up to three timetables, and can fit them into fewer days on campus.</p>
+<p>Students can also follow their study plan as a prerequisite tree and work out the grades they need to reach a target GPA. University admins manage majors, subjects, professors and schedules, and guests can use the GPA tools without an account.</p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code> <code>PostgreSQL</code></p>
 <p><a href="https://play.google.com/store/apps/details?id=com.clovertech.unicurve"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a></p>
 </td>
 </tr>
 <tr>
 <td width="84" align="center" valign="top"><br><img src="assets/icons/budgilo.png" width="56" alt="Budgilo icon"></td>
 <td>
-<h3>Budgilo: income and spending tracker</h3>
-<p>Works offline, with wallets, 142 currencies and 13 languages.</p>
+<h3>Budgilo: a budget tracker that works offline</h3>
+<p>Track income, spending and budgets across several wallets. The data is saved on the phone, so the app works offline and needs no account.</p>
+<p>Charts show where the money goes, and transfers work between wallets in different currencies. It supports 142 currencies, 10 themes and 13 languages, including right-to-left Arabic.</p>
 <p><code>Flutter</code> <code>Riverpod</code> <code>Hive</code> <code>fl_chart</code> <code>Local&nbsp;notifications</code></p>
 <p><a href="https://play.google.com/store/apps/details?id=com.budgifydev.budgify"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a> <a href="https://github.com/Ahmaddoolt/budgify-app"><img src="https://img.shields.io/badge/Source_code-5B5BD6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code"></a></p>
 </td>
@@ -186,8 +198,9 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 <td width="84" align="center" valign="top"><br><img src="assets/icons/wareed.png" width="56" alt="Wareed icon"></td>
 <td>
 <h3>Wareed: blood donation in Syria</h3>
-<p>Connects blood donors with people who need them, by blood type and distance, and sends alerts.</p>
-<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code> <code>Firebase&nbsp;Messaging</code> <code>Google&nbsp;Maps</code></p>
+<p>When someone needs blood, Wareed finds compatible donors in their city who are available and past their 90-day wait. It ranks them by verification, exact blood type and distance, and shows blood centers on a map.</p>
+<p>Donors, patients, blood center managers and admins each get their own tools. The backend runs on Supabase, with row-level security for sensitive documents and push alerts for requests and low stock. A Gemini assistant answers general questions about donating blood.</p>
+<p><code>Flutter</code> <code>Riverpod</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Edge&nbsp;Functions</code> <code>Firebase&nbsp;Messaging</code> <code>Google&nbsp;Maps</code> <code>Gemini</code></p>
 <p><a href="https://github.com/Ahmaddoolt/bloody"><img src="https://img.shields.io/badge/Source_code-5B5BD6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source code"></a></p>
 </td>
 </tr>
