@@ -143,9 +143,10 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 <tr>
 <td width="84" align="center" valign="top"><br><img src="assets/icons/itland.png" width="56" alt="IT Land icon"></td>
 <td>
-<h3>IT Land website: the company's Arabic site</h3>
-<p>An Arabic-first website where every product has its own case study. I built it with Astro: each page comes from one content file and one shared layout. The Rive animations pause off screen, respect reduced-motion settings and fall back to still artwork.</p>
-<p><code>Astro</code> <code>TypeScript</code> <code>Rive</code></p>
+<h3>IT Land website: every product, one design</h3>
+<p>The company website, where every product has its own case study with its story, features and screens. I built it with Astro: each page comes from one content file and one shared layout, so adding a product doesn't mean designing a new page.</p>
+<p>Every product also has its own animated mark, made with Rive. I generate the main animations from code and keep them under a size limit. They pause off screen, respect reduced-motion settings and fall back to simpler artwork if they can't load.</p>
+<p><code>Astro</code> <code>TypeScript</code> <code>Rive</code> <code>CSS</code></p>
 <p><a href="https://itlandfz.com/"><img src="https://img.shields.io/badge/Website-itlandfz.com-1C6FD9?style=flat-square" alt="Website: itlandfz.com"></a></p>
 </td>
 </tr>
