@@ -21,8 +21,7 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 <p><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart">
 <img src="https://img.shields.io/badge/iOS-555555?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="iOS">
-<img src="https://img.shields.io/badge/Android-1E7E45?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/Java-B35300?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></p>
+<img src="https://img.shields.io/badge/Android-1E7E45?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android"></p>
 <p><code>BLoC</code> <code>Riverpod</code> <code>CallKit</code> <code>Background&nbsp;services</code></p>
 </td>
 </tr>
