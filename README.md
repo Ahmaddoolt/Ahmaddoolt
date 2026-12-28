@@ -197,7 +197,7 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 
 **📚 Learning C# and ASP.NET Core on two real backends:** the Wosoul API and a data server for Otobees. Both use EF Core and PostgreSQL, and both have automated tests.
 
-**🧰 Building Akoding DevKit, my private toolkit, on the DRY principle (don't repeat yourself).** I write and test each part once, then reuse it instead of copying it from app to app. Three of my other projects already use it.
+**🧰 Building Akoding DevKit, a private toolkit I made to put DRY (don't repeat yourself) into practice.** Every app needs the same parts, so I write and test each one once, then reuse it. Three of my other projects already use it.
 
 - 🔐 **Sign-in:** secure token storage, and one token refresh shared by all requests
 - 🔔 **Notifications:** push and local, with matching backends for ASP.NET Core and Supabase
@@ -207,7 +207,7 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 
 ## 🧭 How I work
 
-<p><img src="assets/how-i-work.webp" width="100%" alt="My development cycle: plan, design, build, review, test, release. What I learn starts the next plan."></p>
+<p><img src="assets/how-i-work.webp" width="100%" alt="My development cycle: plan, design, build, review, test, release. If a test fails, I go back to build. What I learn starts the next plan."></p>
 
 <table>
 <tr>
@@ -228,7 +228,7 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 </tr>
 <tr>
 <td><b>🧪&nbsp;Test</b></td>
-<td>Static analysis and automated tests, then real phones. I add load tests with k6 where traffic matters.</td>
+<td>Static analysis and automated tests, then real phones. I add load tests with k6 where traffic matters. If something fails, it goes back to Build, then through Review again.</td>
 </tr>
 <tr>
 <td><b>🚀&nbsp;Release</b></td>
