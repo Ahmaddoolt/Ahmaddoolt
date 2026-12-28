@@ -134,9 +134,10 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 <td width="84" align="center" valign="top"><br><img src="assets/icons/wosoul.png" width="56" alt="Wosoul icon"></td>
 <td>
 <h3>Wosoul: website accessibility</h3>
-<p>One button lets visitors change how a website looks, follow a reading guide and have the page read aloud, in Arabic and English. I work on the TypeScript SDK, its ASP.NET Core API and the portal for site owners.</p>
-<p><code>TypeScript</code> <code>ASP.NET&nbsp;Core</code> <code>PostgreSQL</code></p>
-<p><img src="https://img.shields.io/badge/Status-In_development-A84B00?style=flat-square" alt="Status: In development"></p>
+<p>One button lets visitors adjust a website to the way they read: larger text, contrast, a reading guide, read aloud and sign language videos, in Arabic and English. Site owners add it with one script tag, whether the site is plain HTML, React, Vue or Angular.</p>
+<p>I built it on my own at IT Land: the TypeScript SDK, the ASP.NET Core API, the React dashboard for site owners and the bilingual product website. Read aloud uses natural voices from Azure AI Speech, and falls back to the device's own voice if Azure can't answer. I've tested it in Chrome, Edge, Firefox and WebKit, Safari's engine.</p>
+<p><code>TypeScript</code> <code>ASP.NET&nbsp;Core</code> <code>EF&nbsp;Core</code> <code>PostgreSQL</code> <code>React</code> <code>Azure&nbsp;AI&nbsp;Speech</code> <code>Docker</code></p>
+<p><a href="https://wosoul.staging.itlandfz.com/"><img src="https://img.shields.io/badge/Demo-Wosoul_website-1C6FD9?style=flat-square" alt="Demo: Wosoul website"></a> <img src="https://img.shields.io/badge/Status-In_development-A84B00?style=flat-square" alt="Status: In development"></p>
 </td>
 </tr>
 <tr>
@@ -194,21 +195,53 @@ At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies)
 
 ## 🔭 Right now
 
-- 🗺️ Adding an offline map and place search to Otobees
-- 📚 Learning C# and ASP.NET Core by building a data server for Otobees
-- 🧰 Building Akoding DevKit, a private toolkit of the parts every app needs: sign-in, notifications, maps, logging
+**📚 Learning C# and ASP.NET Core on two real backends:** the Wosoul API and a data server for Otobees. Both use EF Core and PostgreSQL, and both have automated tests.
+
+**🧰 Building Akoding DevKit, my private toolkit, on the DRY principle (don't repeat yourself).** I write and test each part once, then reuse it instead of copying it from app to app. Three of my other projects already use it.
+
+- 🔐 **Sign-in:** secure token storage, and one token refresh shared by all requests
+- 🔔 **Notifications:** push and local, with matching backends for ASP.NET Core and Supabase
+- 🗺️ **Maps:** Google Maps with the user's location, markers and route lines
+- 🎨 **App core:** design system, light and dark themes, logging, error handling and an HTTP client
+- 📱 **UI:** ready-made parts, such as four styles of bottom navigation bar
 
 ## 🧭 How I work
 
-I write a short spec before I build a feature. I use AI coding agents for part of the work, and I review and test the result.
+<p><img src="assets/how-i-work.webp" width="100%" alt="My development cycle: plan, design, build, review, test, release. What I learn starts the next plan."></p>
+
+<table>
+<tr>
+<td><b>📝&nbsp;Plan</b></td>
+<td>I write a short spec first: the goal, the edge cases and how I'll know it's done. Wosoul alone has more than 120 of them.</td>
+</tr>
+<tr>
+<td><b>🎨&nbsp;Design</b></td>
+<td>I work out every state of a screen, not only the perfect one: loading, empty, error, large text and right-to-left Arabic.</td>
+</tr>
+<tr>
+<td><b>🧱&nbsp;Build</b></td>
+<td>Clean Architecture in small, reusable parts. AI coding agents help me with some of the code.</td>
+</tr>
+<tr>
+<td><b>🔍&nbsp;Review</b></td>
+<td>I check the changes against the spec, including the code AI wrote.</td>
+</tr>
+<tr>
+<td><b>🧪&nbsp;Test</b></td>
+<td>Static analysis and automated tests, then real phones. I add load tests with k6 where traffic matters.</td>
+</tr>
+<tr>
+<td><b>🚀&nbsp;Release</b></td>
+<td>Google Play and the App Store, with Shorebird set up for quick fixes in the Wi apps.</td>
+</tr>
+</table>
 
 Most of my code is in private repositories, so the activity graph on this page shows only a small part of it.
 
 ## 🎓 Background
 
 - 🎓 B.Sc. in Information Engineering, Aljazeera Private University, 2024
-- ♿ Web Accessibility certificate, ITU Academy, November 2026
-- 💬 Arabic (native) and English
+- 💬 Arabic (native) and English (B2)
 
 <div align="center">
 <br>
