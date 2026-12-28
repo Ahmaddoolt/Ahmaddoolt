@@ -8,9 +8,9 @@
 
 </div>
 
-I'm a Flutter developer in Damascus. A lot of my work is on things that have to keep working when the phone is locked, the app is closed or there's no signal: ride requests that ring, video calls that connect, bus trips you can plan offline.
+I'm a Flutter developer building iOS and Android apps for rides, video calls, transit and education. A lot of my work is on the moments an app can't afford to miss: a ride request on a locked phone, a video call answered while the app is closed, a bus trip planned with no signal.
 
-I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies) since June 2025, and I build my own apps under the name Akoding.
+At [IT Land Technologies](https://www.linkedin.com/company/it-land-technologies), since June 2025, I work on ride-hailing, sign language, education and accessibility products. I also design, build and publish my own apps under the name Akoding.
 
 ## 🛠️ Tech stack
 
@@ -22,7 +22,6 @@ I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-t
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart">
 <img src="https://img.shields.io/badge/iOS-555555?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="iOS">
 <img src="https://img.shields.io/badge/Android-1E7E45?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin">
 <img src="https://img.shields.io/badge/Java-B35300?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></p>
 <p><code>BLoC</code> <code>Riverpod</code> <code>CallKit</code> <code>Background&nbsp;services</code></p>
 </td>
@@ -61,6 +60,7 @@ I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-t
 <td>
 <p><img src="https://img.shields.io/badge/C%23-7B3FA0?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#">
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin">
 <img src="https://img.shields.io/badge/Docker-1370BF?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"></p>
 <p><code>EF&nbsp;Core</code> <code>xUnit</code></p>
 </td>
@@ -71,14 +71,23 @@ I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-t
 
 <table>
 <tr>
-<td width="84" align="center" valign="top"><br><img src="assets/icons/wi-driver.png" width="56" alt="Wi Driver icon"><br><br><img src="assets/icons/wi-ride.png" width="56" alt="Wi Ride &amp; More icon"></td>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/wi-driver.png" width="56" alt="Wi Driver icon"></td>
 <td>
-<h3>Wi: ride-hailing apps for drivers and passengers</h3>
-<p>A driver who doesn't hear a request loses the ride. On Android I built a full-screen alert in native Java that wakes a locked phone and shows the route, the price, and the Accept and Decline buttons. A request can arrive by push, live socket or background polling, so the app removes duplicates and rings once.</p>
-<p>For passengers I built scheduled rides and international trips with a choice of vehicle. I also moved both apps' state management from GetX to BLoC. Together they have about 1,000 automated tests.</p>
-<p><code>Flutter</code> <code>BLoC</code> <code>Native&nbsp;Java</code> <code>Pusher</code> <code>Firebase</code> <code>Google&nbsp;Maps</code></p>
-<p><a href="https://play.google.com/store/apps/details?id=com.wi.driverAn"><img src="https://img.shields.io/badge/Wi_Driver-Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Wi Driver: Google Play"></a> <a href="https://apps.apple.com/app/id6760003567"><img src="https://img.shields.io/badge/Wi_Driver-App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="Wi Driver: App Store"></a><br>
-<a href="https://play.google.com/store/apps/details?id=com.wi.passenger"><img src="https://img.shields.io/badge/Wi_Ride-Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Wi Ride: Google Play"></a> <a href="https://apps.apple.com/app/id6759909887"><img src="https://img.shields.io/badge/Wi_Ride-App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="Wi Ride: App Store"></a></p>
+<h3>Wi Driver: ride requests that reach the driver</h3>
+<p>A driver who doesn't hear a request loses the ride. On Android I built a full-screen alert in native Java that wakes a locked phone and shows the route, the price, and the Accept and Decline buttons. A request can arrive by push, live socket or background polling, so the app puts them in one queue, removes duplicates and rings once.</p>
+<p>I also moved the app from GetX to BLoC and Clean Architecture across 18 feature modules, worked on background location updates, and load-tested trip dispatch with k6.</p>
+<p><code>Flutter</code> <code>BLoC</code> <code>Native&nbsp;Java</code> <code>CallKit</code> <code>Pusher</code> <code>Firebase</code> <code>Google&nbsp;Maps</code> <code>k6</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.wi.driverAn"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Wi Driver on Google Play"></a> <a href="https://apps.apple.com/app/id6760003567"><img src="https://img.shields.io/badge/App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="Wi Driver on the App Store"></a></p>
+</td>
+</tr>
+<tr>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/wi-ride.png" width="56" alt="Wi Ride &amp; More icon"></td>
+<td>
+<h3>Wi Ride &amp; More: booking and live tracking for passengers</h3>
+<p>I built scheduled rides and international trips with a choice of vehicle, and moved the app from GetX to BLoC in small, tested steps. GPS is noisy, so I filter out impossible jumps and move the driver's car smoothly across the map.</p>
+<p>The app runs in Arabic, English and Chinese. Together, the two Wi apps have more than 1,200 passing tests.</p>
+<p><code>Flutter</code> <code>BLoC</code> <code>Google&nbsp;Maps</code> <code>Pusher</code> <code>Firebase</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.wi.passenger"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Wi Ride on Google Play"></a> <a href="https://apps.apple.com/app/id6759909887"><img src="https://img.shields.io/badge/App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="Wi Ride on the App Store"></a></p>
 </td>
 </tr>
 <tr>
@@ -86,27 +95,57 @@ I've worked at [IT Land Technologies](https://www.linkedin.com/company/it-land-t
 <td>
 <h3>Signo: video calls with a sign language interpreter</h3>
 <p>If you answer a call while the app is closed, the phone reports your answer before Flutter has started, and the answer can get lost. I made Signo pick that call up on launch, but only when it was really answered, so a phone that is still ringing never joins by itself.</p>
-<p>I work on Signo with a team, and I also added the in-call chat and redesigned many of the screens.</p>
-<p><code>Flutter</code> <code>BLoC</code> <code>Agora</code> <code>CallKit</code> <code>Native&nbsp;Kotlin</code></p>
-<p><a href="https://play.google.com/store/apps/details?id=com.itland.metasign"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Google Play"></a> <a href="https://apps.apple.com/app/id1642515920"><img src="https://img.shields.io/badge/App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="App Store"></a></p>
+<p>I work on Signo with a team. I also worked on video that froze or went black, added the in-call chat, and redesigned the app for phones, tablets and large displays.</p>
+<p><code>Flutter</code> <code>BLoC</code> <code>Agora</code> <code>CallKit</code> <code>Swift</code> <code>Kotlin</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.itland.metasign"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Signo on Google Play"></a> <a href="https://apps.apple.com/app/id1642515920"><img src="https://img.shields.io/badge/App_Store-0A6ED1?style=flat-square&amp;logo=appstore&amp;logoColor=white" alt="Signo on the App Store"></a></p>
 </td>
 </tr>
 <tr>
-<td width="84" align="center" valign="top"><br><img src="assets/icons/mada.png" width="56" alt="Mada icon"></td>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/ministers.png" width="56" alt="Ministers icon"></td>
 <td>
-<h3>Mada: student and teacher apps for online tutoring</h3>
-<p>A team project with live classes on BigBlueButton. My part includes the checkout redesign, shared links that open the right class, and the wallet where teachers follow their earnings.</p>
-<p><code>Flutter</code> <code>BLoC</code> <code>BigBlueButton</code> <code>Deep&nbsp;links</code></p>
-<p><a href="https://play.google.com/store/apps/details?id=net.expertree"><img src="https://img.shields.io/badge/Student_app-Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Student app: Google Play"></a> <a href="https://play.google.com/store/apps/details?id=net.expertree.teacher"><img src="https://img.shields.io/badge/Teacher_app-Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Teacher app: Google Play"></a></p>
+<h3>Ministers: accessible reception for public services</h3>
+<p>Visitors choose a service at a kiosk, staff manage the queue, and an appointment can continue by video with a sign language interpreter. I joined an existing team project and worked on the TV and web versions.</p>
+<p>I built an on-screen keyboard for TV remotes in Arabic and English, fixed calls that opened twice, added a check for camera video that stalls, and prepared the web version for kiosks.</p>
+<p><code>Flutter</code> <code>Android&nbsp;TV</code> <code>Flutter&nbsp;Web</code> <code>Agora</code> <code>SignalR</code></p>
+<p><a href="https://akoding.dev/#work-ministry-reception"><img src="https://img.shields.io/badge/Case_study-akoding.dev-1C6FD9?style=flat-square" alt="Case study: akoding.dev"></a></p>
+</td>
+</tr>
+<tr>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/mada.png" width="56" alt="Mada Student icon"></td>
+<td>
+<h3>Mada Student: find a tutor and join the class</h3>
+<p>Students compare tutors, book a session, pay with points and join live classes. I redesigned checkout and the home, tutor and session screens, and made shared links open the right class even when the app was closed.</p>
+<p>It's a team project in four languages. I also worked on the points screens, file downloads in the live classroom, and recovery when the classroom page crashes on Android.</p>
+<p><code>Flutter</code> <code>BLoC</code> <code>BigBlueButton</code> <code>Deep&nbsp;links</code> <code>Firebase</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=net.expertree"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Mada Student on Google Play"></a></p>
+</td>
+</tr>
+<tr>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/mada-teacher.png" width="56" alt="Mada Teacher icon"></td>
+<td>
+<h3>Mada Teacher: live classes and earnings</h3>
+<p>Teachers publish sessions, run live classes and follow what they earn. I built the wallet: points balance, earnings history, and withdrawal requests with their status.</p>
+<p>I also fixed text fields that broke when the language changed, and screens that slid under the system bars on newer Android versions.</p>
+<p><code>Flutter</code> <code>BLoC</code> <code>BigBlueButton</code> <code>Localization</code></p>
+<p><a href="https://play.google.com/store/apps/details?id=net.expertree.teacher"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Mada Teacher on Google Play"></a></p>
 </td>
 </tr>
 <tr>
 <td width="84" align="center" valign="top"><br><img src="assets/icons/wosoul.png" width="56" alt="Wosoul icon"></td>
 <td>
 <h3>Wosoul: website accessibility</h3>
-<p>A widget that lets visitors change how a website looks and have it read aloud, in Arabic and English. I work on the TypeScript SDK, its ASP.NET Core API and the portal for site owners.</p>
+<p>One button lets visitors change how a website looks, follow a reading guide and have the page read aloud, in Arabic and English. I work on the TypeScript SDK, its ASP.NET Core API and the portal for site owners.</p>
 <p><code>TypeScript</code> <code>ASP.NET&nbsp;Core</code> <code>PostgreSQL</code></p>
 <p><img src="https://img.shields.io/badge/Status-In_development-A84B00?style=flat-square" alt="Status: In development"></p>
+</td>
+</tr>
+<tr>
+<td width="84" align="center" valign="top"><br><img src="assets/icons/itland.png" width="56" alt="IT Land icon"></td>
+<td>
+<h3>IT Land website: the company's Arabic site</h3>
+<p>An Arabic-first website where every product has its own case study. I built it with Astro: each page comes from one content file and one shared layout. The Rive animations pause off screen, respect reduced-motion settings and fall back to still artwork.</p>
+<p><code>Astro</code> <code>TypeScript</code> <code>Rive</code></p>
+<p><a href="https://itlandfz.com/"><img src="https://img.shields.io/badge/Website-itlandfz.com-1C6FD9?style=flat-square" alt="Website: itlandfz.com"></a></p>
 </td>
 </tr>
 </table>
